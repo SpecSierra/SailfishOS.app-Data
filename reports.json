@@ -18272,6 +18272,36 @@
       "native_app_name": null,
       "id": "d643be76-be65-4396-bc49-81de262273cf",
       "created_at": "2026-11-27T15:56:45.765331"
+    },
+    {
+      "app_id": "ad7ae66a-e33b-451f-8fbb-732ef4075c1c",
+      "reporter_name": "Kai",
+      "device": "Jolla Phone 2",
+      "sailfish_version": "5.2",
+      "app_version": "4.1.4 (534)",
+      "notes": "As stated above, works when downloaded from Aurora and device is spoofed as Google Pixel 9a. Spoofing may be turned off after install. Needs MicroG for the map.",
+      "user_id": null,
+      "platform": "android",
+      "works": "yes",
+      "dependency": "microg",
+      "native_app_name": null,
+      "id": "27461781-c5a7-4849-bac2-0c2a1da34ca9",
+      "created_at": "2026-11-28T14:35:50.384741"
+    },
+    {
+      "app_id": "1fd779dd-9148-4b62-b2ee-e61dc25b7f0d",
+      "reporter_name": "Skappari",
+      "device": "Jolla Phone 2",
+      "sailfish_version": "5.2",
+      "app_version": "10.4.0 (1009)",
+      "notes": "Prerequisites: up-to-date Android web browser (for example DuckDuckGo) set as default browser, Android email client (for example Thunderbird) with you account set up. This needs to the account St1 app uses.\r\n\r\nDownload app and do not try to log in with your email. Just log in as \"guest\". Now the app is running, but your personal account is not logged in. Enter your email and click the button \"Open email app\". You'll get a confirmation email. Click the link in the email. Default Android browser opens and a promt \"Open in other app\" is shown. Tap \"Open\". You'll likely reurn to the Sailfish OS home screen. Tap the St1 Way app card and you should see terms and conditions page. Click \"I agree\" and you are golden!\r\n\r\nPayment with credit was successful. I did not try payment without MicroG, but it was enabled during payment.",
+      "user_id": null,
+      "platform": "android",
+      "works": "yes",
+      "dependency": "microg",
+      "native_app_name": null,
+      "id": "64f94336-b72b-47e8-9034-4df52b13d7cc",
+      "created_at": "2026-11-28T16:18:59.541103"
     }
   ]
 }
