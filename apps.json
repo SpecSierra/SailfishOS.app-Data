@@ -10621,10 +10621,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 1,
+      "reports_count": 2,
       "id": "aa426e54-d3a2-478e-9ed1-c6836d337fe1",
       "created_at": "2026-07-29T21:58:44.808439",
-      "updated_at": "2026-07-29T21:59:41.541554"
+      "updated_at": "2026-11-30T12:08:50.680856"
     },
     {
       "android_name": "Fitness24Seven",
@@ -10689,10 +10689,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 2,
+      "reports_count": 3,
       "id": "50fd0049-ccf9-4f44-8669-820e5ae83b03",
       "created_at": "2026-07-30T16:06:06.939707",
-      "updated_at": "2026-11-01T10:19:53.064042"
+      "updated_at": "2026-11-30T12:03:15.874309"
     },
     {
       "android_name": "Steam Chat",
@@ -14819,6 +14819,23 @@
       "id": "65fd5056-3971-40f0-9f2e-45ad849a37fa",
       "created_at": "2026-11-26T09:05:50.647343",
       "updated_at": "2026-11-26T09:06:17.644407"
+    },
+    {
+      "android_name": "TwoVerify",
+      "android_package": "com.twoverify.app",
+      "android_description": "With the \"TwoVerify\" two-factor authentication app, you can securely log in to your online banking and conveniently authorize transfers on your smartphone or tablet. THE APP OFFERS Everything in one place: View and confirm transactions, such as transfers or standing orders from various banks, all in one app. Use on multiple devices: Device-independent and always at hand. Quick setup: Set a password just once and you're ready to go in the app. Authorization in just 2 clicks: Quick and easy confir",
+      "android_icon_url": "/icons/com_twoverify_app.png",
+      "category": "banking",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 1,
+      "id": "be9176c1-cbd8-4536-9d26-922f09a3c773",
+      "created_at": "2026-11-30T12:40:42.522571",
+      "updated_at": "2026-11-30T12:47:55.871935"
     }
   ]
 }
