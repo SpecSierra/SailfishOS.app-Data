@@ -59,9 +59,9 @@
       "android_support_works": "unknown",
       "android_support_rating": 0,
       "android_support_notes": "",
-      "reports_count": 4,
+      "reports_count": 5,
       "created_at": "2024-01-01T00:00:00",
-      "updated_at": "2026-08-14T11:37:27.812150"
+      "updated_at": "2026-12-03T11:36:02.020431"
     },
     {
       "id": "4",
@@ -94,10 +94,10 @@
       "android_support_works": "yes",
       "android_support_rating": 5,
       "android_support_notes": "",
-      "reports_count": 8,
+      "reports_count": 9,
       "id": "5",
       "created_at": "2024-01-01T00:00:00",
-      "updated_at": "2026-11-01T16:34:58.722035"
+      "updated_at": "2026-12-03T11:39:36.398855"
     },
     {
       "android_name": "YouTube",
@@ -1141,9 +1141,9 @@
       "android_support_works": "yes",
       "android_support_rating": 5,
       "android_support_notes": "Works (A1/G1)",
-      "reports_count": 6,
+      "reports_count": 7,
       "created_at": "2026-01-19T22:00:00",
-      "updated_at": "2026-09-24T18:25:08.373435"
+      "updated_at": "2026-12-03T11:32:57.729999"
     },
     {
       "id": "bank-de-postbank",
@@ -6779,10 +6779,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 4,
+      "reports_count": 5,
       "id": "4627fbe4-fe01-4cef-9886-aaae9772dd43",
       "created_at": "2026-04-06T17:40:04.058918",
-      "updated_at": "2026-11-12T10:25:01.243593"
+      "updated_at": "2026-12-03T11:37:28.965888"
     },
     {
       "android_name": "ConnectBot",
@@ -8785,10 +8785,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 1,
+      "reports_count": 2,
       "id": "b007f396-ba19-4798-87a0-e6abd1187dbc",
       "created_at": "2026-07-16T09:40:45.743896",
-      "updated_at": "2026-08-28T08:31:30.674824"
+      "updated_at": "2026-12-03T11:29:00.303927"
     },
     {
       "android_name": "Anker",
@@ -11564,10 +11564,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 1,
+      "reports_count": 2,
       "id": "b59aefb4-1c4e-4a89-a50f-7c8dc0ca9fe5",
       "created_at": "2026-08-19T18:06:17.834272",
-      "updated_at": "2026-08-19T18:07:27.283588"
+      "updated_at": "2026-12-03T11:25:38.999197"
     },
     {
       "android_name": "hvv switch – Mobility Hamburg",
