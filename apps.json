@@ -14870,6 +14870,40 @@
       "id": "f29302cf-3da8-457f-97d8-6d74f015bc38",
       "created_at": "2026-12-01T21:43:29.678925",
       "updated_at": "2026-12-01T21:45:19.526586"
+    },
+    {
+      "android_name": "MobilePay",
+      "android_package": "dk.danskebank.mobilepay",
+      "android_description": "Hi! This is MobilePay. You know, that app that makes payments very, very easy: Send money to a friend (or someone you don't know), pay in shops, online, or in other apps. And that's far from the only thing you can do. You can also use MobilePay to: * Request money * Receive money * Pay your bills * Have recurring payment agreements * Split expenses in a group * Collect money with a box * Send (scheduled) money gifts wrapped in digital wrapping paper Did we mention that it's completely safe to se",
+      "android_icon_url": "/icons/dk_danskebank_mobilepay.png",
+      "category": "banking",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 6,
+      "id": "4aa002bc-243a-45c3-80bb-6d71fe9ed86d",
+      "created_at": "2026-12-05T13:38:50.082475",
+      "updated_at": "2026-12-05T15:07:12.299415"
+    },
+    {
+      "android_name": "Autoliitto",
+      "android_package": "fi.autoliitto.app",
+      "android_description": "The Autoliitto app is a customer application intended for Autoliitto members. It allows members to easily request roadside assistance at the press of a button. Through the app, the location details of the person needing help are transmitted to the Autoliitto Roadside Assistance service center, enabling assistance to be dispatched more quickly and directly to the correct location. For Autoliitto Plus and Premium members, the services are included in the membership according to the terms. As a Bas",
+      "android_icon_url": "/icons/fi_autoliitto_app.png",
+      "category": "travel",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 1,
+      "id": "14a34abf-d3e9-4bb0-9f3f-94598b72dc81",
+      "created_at": "2026-12-05T21:17:06.149826",
+      "updated_at": "2026-12-05T21:36:29.299754"
     }
   ]
 }
