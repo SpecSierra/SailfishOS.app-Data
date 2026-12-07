@@ -6347,15 +6347,15 @@
       "android_icon_url": "/icons/au_com_shiftyjelly_pocketcasts.png",
       "category": "music",
       "countries": [],
-      "native_exists": false,
-      "native_name": "",
-      "native_store_url": "",
+      "native_exists": true,
+      "native_name": "Podcatcher",
+      "native_store_url": "https://github.com/CarolusMagnus/Podcatcher",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 0,
+      "reports_count": 2,
       "id": "f1260af9-4ea0-4039-9463-d2420310369a",
       "created_at": "2026-02-21T02:56:39.485922",
-      "updated_at": "2026-02-21T02:56:39.485934"
+      "updated_at": "2026-12-06T18:58:31.880196"
     },
     {
       "android_name": "itsme",

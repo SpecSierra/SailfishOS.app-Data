@@ -18647,6 +18647,36 @@
       "native_app_name": null,
       "id": "fa5751f3-d27c-4593-8b62-b6121d7a82cd",
       "created_at": "2026-12-05T21:36:29.239064"
+    },
+    {
+      "app_id": "f1260af9-4ea0-4039-9463-d2420310369a",
+      "reporter_name": "Andreas Geißler",
+      "device": "Jolla Phone 2",
+      "sailfish_version": "5.2",
+      "app_version": "",
+      "notes": "Works after login, will check some native apps as well",
+      "user_id": null,
+      "platform": "android",
+      "works": "yes",
+      "dependency": "none",
+      "native_app_name": null,
+      "id": "3c592dd4-44e6-4483-950e-2e39016448df",
+      "created_at": "2026-12-06T18:39:01.137853"
+    },
+    {
+      "app_id": "f1260af9-4ea0-4039-9463-d2420310369a",
+      "reporter_name": "Andreas Geißler",
+      "device": "Jolla Phone 2",
+      "sailfish_version": "5.2",
+      "app_version": "",
+      "notes": "Seems to work, but has less features than \"Pocket Casts\"",
+      "user_id": null,
+      "platform": "native",
+      "works": "yes",
+      "dependency": null,
+      "native_app_name": "Podcatcher",
+      "id": "60826af2-bc83-45e8-97d8-c183eb5694fc",
+      "created_at": "2026-12-06T18:58:31.712844"
     }
   ]
 }
