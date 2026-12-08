@@ -1061,9 +1061,9 @@
       "android_support_works": "yes",
       "android_support_rating": 5,
       "android_support_notes": "Works with MicroG (G1)",
-      "reports_count": 1,
+      "reports_count": 2,
       "created_at": "2026-01-19T22:00:00",
-      "updated_at": "2026-01-19T22:00:00"
+      "updated_at": "2026-12-07T11:50:36.402115"
     },
     {
       "id": "bank-de-dab",
@@ -14904,6 +14904,40 @@
       "id": "14a34abf-d3e9-4bb0-9f3f-94598b72dc81",
       "created_at": "2026-12-05T21:17:06.149826",
       "updated_at": "2026-12-05T21:36:29.299754"
+    },
+    {
+      "android_name": "Weather & Radar Forecast",
+      "android_package": "de.wetteronline.wetterapp",
+      "android_description": "Never get caught off guard by the weather With Weather & Radar, you see the weather at a glance — with one WeatherRadar that brings rain, clouds, sun, lightning, fog, and temperature together on one map. Wondering if rain is moving in, the sun will break through, or a thunderstorm is building nearby? WeatherRadar shows how sun, rain, clouds, fog, thunderstorms, lightning, and temperature are developing now, over the next few hours, and up to 4 days ahead: minute by minute for short-term changes,",
+      "android_icon_url": "/icons/de_wetteronline_wetterapp.png",
+      "category": "travel",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 1,
+      "id": "d85f2c0d-c118-4729-a00d-d1f902207471",
+      "created_at": "2026-12-07T09:59:03.056720",
+      "updated_at": "2026-12-07T10:00:11.318908"
+    },
+    {
+      "android_name": "Swiss Post",
+      "android_package": "com.nth.swisspost",
+      "android_description": "Your Swiss Post. Simple, fast and anywhere. With the Post-App, you’ll always have our most important services at hand. You can track, manage or frank letters and parcels in just a few clicks, use the pick@home or My Post 24 services with ease and keep an overview of your postal transactions at all times – whether at home, in the office or on the go. Functions in detail: • My consignments: Never miss a delivery. You receive information about upcoming consignments via push notifications and can ma",
+      "android_icon_url": "/icons/com_nth_swisspost.png",
+      "category": "business",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 2,
+      "id": "55c5dd7e-dff5-4330-a953-7ef1f3240847",
+      "created_at": "2026-12-07T13:46:32.006045",
+      "updated_at": "2026-12-07T13:48:45.942763"
     }
   ]
 }
