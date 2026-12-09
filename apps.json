@@ -14938,6 +14938,23 @@
       "id": "55c5dd7e-dff5-4330-a953-7ef1f3240847",
       "created_at": "2026-12-07T13:46:32.006045",
       "updated_at": "2026-12-07T13:48:45.942763"
+    },
+    {
+      "android_name": "EquateMobile",
+      "android_package": "com.equatex.mobile",
+      "android_description": "EquateMobile is the mobile companion app for EquatePlus, the equity compensation platform provided by Computershare and Equatex, part of the Computershare Group. The app gives you an easy-to-read overview of your plans, including portfolio value, performance, plan events and transaction history. You can place and manage trades, complete tasks and elections, and access your documents, statements and agreements directly from your mobile device. New participants can activate their account and compl",
+      "android_icon_url": "/icons/com_equatex_mobile.png",
+      "category": "banking",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 1,
+      "id": "60e2b1ea-e302-4aea-9ad6-a951f22212bf",
+      "created_at": "2026-12-08T23:21:59.950959",
+      "updated_at": "2026-12-08T23:23:29.444040"
     }
   ]
 }
