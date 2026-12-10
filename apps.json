@@ -761,9 +761,9 @@
       "android_support_works": "yes",
       "android_support_rating": 5,
       "android_support_notes": "Works with MicroG (G1)",
-      "reports_count": 1,
+      "reports_count": 2,
       "created_at": "2026-01-19T22:00:00",
-      "updated_at": "2026-01-21T14:33:02.898680"
+      "updated_at": "2026-12-09T13:37:27.898924"
     },
     {
       "id": "bank-fi-op-mobiili",
@@ -3286,10 +3286,10 @@
       "dependency": "none",
       "browser_works": "unknown",
       "browser_notes": "",
-      "reports_count": 7,
+      "reports_count": 8,
       "id": "57ff5279-ccec-47c4-9dd1-0825720a464f",
       "created_at": "2026-01-23T08:40:06.917941",
-      "updated_at": "2026-12-01T20:52:55.567770"
+      "updated_at": "2026-12-09T12:28:56.016318"
     },
     {
       "android_name": "EVENTIM DE: Tickets for Events",
@@ -4619,10 +4619,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 2,
+      "reports_count": 3,
       "id": "801e30fd-1d71-472f-adaa-893d0845b1f3",
       "created_at": "2026-01-31T01:16:52.632637",
-      "updated_at": "2026-03-22T19:58:25.515964"
+      "updated_at": "2026-12-09T22:58:59.560280"
     },
     {
       "android_name": "impots.gouv",
@@ -6454,10 +6454,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 5,
+      "reports_count": 6,
       "id": "3ec25972-eb93-4828-bc31-e384d36ffdae",
       "created_at": "2026-03-10T20:06:19.513736",
-      "updated_at": "2026-10-15T07:14:55.767972"
+      "updated_at": "2026-12-09T21:49:38.023310"
     },
     {
       "android_name": "Mediolanum",
@@ -14955,6 +14955,125 @@
       "id": "60e2b1ea-e302-4aea-9ad6-a951f22212bf",
       "created_at": "2026-12-08T23:21:59.950959",
       "updated_at": "2026-12-08T23:23:29.444040"
+    },
+    {
+      "android_name": "ATH Móvil",
+      "android_package": "com.evertec.athmovil.android",
+      "android_description": "ATH Móvil is an ATH® Network application that allows you to: − Transfer money instantly to more than 2 million persons using only their phone number. − Transfer money between your registered cards, even if they are from multiple financial institutions. − Make payments at any time, from anywhere, in real time and securely. − Donate to non-profit organizations. − Get the balance of your accounts. To use ATH Móvil you must: − Be a client of a bank or credit union affiliated to the ATH® network that",
+      "android_icon_url": "/icons/com_evertec_athmovil_android.png",
+      "category": "banking",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "f513baab-febc-4ce5-9dcb-fdb3e13ae0ee",
+      "created_at": "2026-12-09T10:46:33.637924",
+      "updated_at": "2026-12-09T10:46:33.637938"
+    },
+    {
+      "android_name": "Mailfence secure private email",
+      "android_package": "com.contactoffice.mailfence",
+      "android_description": "Mailfence is an encrypted email service that offers a secure and private Email suite with Drive and Workspaces. Restore Privacy says : \"Mailfence is a fully-featured alternative to Gmail. Whether you are a regular privacy-conscious user or managing a business team, Mailfence can cater to your needs.\" The Mailfence app consists of different tools all integrated in an easy to use interface. Messages : • Create a @mailfence.com or @mf.me email address • Send and receive emails • Send and receive Op",
+      "android_icon_url": "/icons/com_contactoffice_mailfence.png",
+      "category": "messaging",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "1b989fe2-a5ba-420e-8069-ea23ae5295a6",
+      "created_at": "2026-12-09T11:13:30.039910",
+      "updated_at": "2026-12-09T11:13:30.039925"
+    },
+    {
+      "android_name": "Freeletics: Fitness Workouts",
+      "android_package": "com.freeletics.lite",
+      "android_description": "Europe’s #1 fitness app lets you work out anytime, anywhere with the best digital personal trainer – no gym required. Our virtual Coach creates fully personalized workouts, including warm-ups, cooldowns, mobility sessions, and recovery sessions, all designed to help you recover faster and reach your goals quicker. Add weights or gym equipment, mix in running intervals, or keep it simple with calisthenics and bodyweight HIIT workouts at home – perfect for training as a hybrid athlete. Whether you",
+      "android_icon_url": "/icons/com_freeletics_lite.png",
+      "category": "health",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "77de2774-fab8-40a5-a7b4-522f313fe79c",
+      "created_at": "2026-12-09T11:17:12.478519",
+      "updated_at": "2026-12-09T11:17:12.478544"
+    },
+    {
+      "android_name": "Postbank",
+      "android_package": "de.postbank.banking",
+      "android_description": "The Bank that fits. ACCOUNT OPENING Open your current account directly within the app. Your account is active and ready to use in just a few minutes. BALANCES AND TRANSACTIONS You always stay on top of your current account balance and all account transactions. TRANSFERS Transfer money (in real time) – also via QR code or photo transfer. Manage your standing orders and quickly set up a scheduled transfer. And the best part: authorize your transactions securely directly in the app with BestSign. S",
+      "android_icon_url": "/icons/de_postbank_banking.png",
+      "category": "banking",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 1,
+      "id": "30ec6d80-9a83-47ab-a4e3-04605588400d",
+      "created_at": "2026-12-09T13:25:59.807840",
+      "updated_at": "2026-12-09T13:28:13.159009"
+    },
+    {
+      "android_name": "BMW Bank 2FA App",
+      "android_package": "com.kobil.fis.bmw",
+      "android_description": "BMW Bank 2FA app. Secure, simple and intuitive: The BMW Bank two-factor authentication app (BMW Bank 2FA app for short) makes your BMW online banking more secure. This will provide you with optimal protection for your account. TWO-FACTOR AUTHENTICATION FOR MORE PROTECTION Thanks to two-factor authentication, your BMW online banking remains completely protected. In addition to your password, additional confirmation via the app is required in order to log in and carry out actions such as transfers",
+      "android_icon_url": "/icons/com_kobil_fis_bmw.png",
+      "category": "banking",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "b49ce702-4ce8-4bc1-a622-522b3aeddbd6",
+      "created_at": "2026-12-09T21:47:00.306622",
+      "updated_at": "2026-12-09T21:47:00.306657"
+    },
+    {
+      "android_name": "TK-App",
+      "android_package": "de.tk.tkapp",
+      "android_description": "“Die Techniker” provides its customers with a digital all-purpose tool. For example, you can use this app to upload your receipts for reimbursement, view existing sick notes, or do something for your fitness while collecting bonus points. FEATURES - Protection of sensitive data through secure login (e.g. no rooted devices allowed) - Transmission of sick notes and documents - Send messages to the Techniker - Receive letters from the Techniker - Use the TK bonus program completely digitally - TK-F",
+      "android_icon_url": "/icons/de_tk_tkapp.png",
+      "category": "health",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 1,
+      "id": "e369c1dd-e474-46a4-a07a-8eb024818c1a",
+      "created_at": "2026-12-09T22:45:35.953716",
+      "updated_at": "2026-12-09T22:48:23.752445"
+    },
+    {
+      "android_name": "TK-Ident",
+      "android_package": "de.tk.apps.android.tkident",
+      "android_description": "Use TK-Safe or synchronize e-prescriptions with the e-prescription app. With TK-Ident and your TK Health ID, you can now log in to digital health applications even without your health insurance card – conveniently via smartphone, anytime, anywhere. FEATURES Create and use your personal TK Health ID via TK-Ident. Use TK-Ident to log in to TK-Safe, for example. Manage your registered devices. Manage your consents and permissions. SECURITY The TK-Ident app allows you to access sensitive health data",
+      "android_icon_url": "/icons/de_tk_apps_android_tkident.png",
+      "category": "health",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 1,
+      "id": "8ca1f776-7d7c-419e-8767-fa2190f6367f",
+      "created_at": "2026-12-09T22:49:25.758251",
+      "updated_at": "2026-12-09T22:52:43.100716"
     }
   ]
 }
