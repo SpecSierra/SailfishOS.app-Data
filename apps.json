@@ -7272,10 +7272,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 2,
+      "reports_count": 3,
       "id": "ebff6f7d-2576-4996-b744-c006f59af7db",
       "created_at": "2026-04-27T17:24:07.899294",
-      "updated_at": "2026-08-08T12:49:50.274376"
+      "updated_at": "2026-12-11T21:03:41.951770"
     },
     {
       "android_name": "Olvid",
@@ -14883,10 +14883,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 6,
+      "reports_count": 7,
       "id": "4aa002bc-243a-45c3-80bb-6d71fe9ed86d",
       "created_at": "2026-12-05T13:38:50.082475",
-      "updated_at": "2026-12-05T15:07:12.299415"
+      "updated_at": "2026-12-11T21:01:10.013037"
     },
     {
       "android_name": "Autoliitto",
