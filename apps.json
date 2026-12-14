@@ -781,9 +781,9 @@
       "android_support_works": "partial",
       "android_support_rating": 3,
       "android_support_notes": "Mixed results - some versions work (A1/G1), others don't (G4)",
-      "reports_count": 30,
+      "reports_count": 33,
       "created_at": "2026-01-19T22:00:00",
-      "updated_at": "2026-11-19T12:03:22.663535"
+      "updated_at": "2026-12-13T14:08:43.530475"
     },
     {
       "id": "bank-fi-spankki",
@@ -15074,6 +15074,23 @@
       "id": "8ca1f776-7d7c-419e-8767-fa2190f6367f",
       "created_at": "2026-12-09T22:49:25.758251",
       "updated_at": "2026-12-09T22:52:43.100716"
+    },
+    {
+      "android_name": "My Disney Experience",
+      "android_package": "com.disney.wdw.android",
+      "android_description": "The official Walt Disney World® app makes it easier to plan, explore and enjoy more magic! Use the app to: PLAN AHEAD -Learn about theme parks, water parks, Resort hotels and Disney Springs. -Manage tickets, reservations and plans. -Share plans with family and friends. -Let Disney Genie service build your personalized park itinerary. ENJOY RIDES & SHOWS -Get real-time wait times, park hours, showtimes and Character schedules. -Purchase Lightning Lane passes to save time in line for select experi",
+      "android_icon_url": "/icons/com_disney_wdw_android.png",
+      "category": "entertainment",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "b7c3194d-541a-42b3-bc59-22d91fc21318",
+      "created_at": "2026-12-13T23:06:06.495038",
+      "updated_at": "2026-12-13T23:06:06.495057"
     }
   ]
 }
