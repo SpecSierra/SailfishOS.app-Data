@@ -18932,6 +18932,21 @@
       "native_app_name": null,
       "id": "12531439-2572-48f1-914f-c97e723084f3",
       "created_at": "2026-12-13T14:08:43.475283"
+    },
+    {
+      "app_id": "7cda78fc-e571-407e-9309-652a71bdf17d",
+      "reporter_name": "Anonymous",
+      "device": "Jolla Phone 2",
+      "sailfish_version": "5.2",
+      "app_version": "11.0.1-1",
+      "notes": "Does not open, instead opens a website describing that the app is not supported on rooted devices",
+      "user_id": null,
+      "platform": "android",
+      "works": "no",
+      "dependency": "microg",
+      "native_app_name": null,
+      "id": "84d26c25-00e9-475b-a219-1243aa78727f",
+      "created_at": "2026-12-16T10:01:58.361024"
     }
   ]
 }
