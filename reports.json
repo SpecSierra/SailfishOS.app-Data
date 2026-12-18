@@ -18947,6 +18947,51 @@
       "native_app_name": null,
       "id": "84d26c25-00e9-475b-a219-1243aa78727f",
       "created_at": "2026-12-16T10:01:58.361024"
+    },
+    {
+      "app_id": "eef76465-8722-4dd1-ad00-e742b7ec50ef",
+      "reporter_name": "Andreas Geißler",
+      "device": "Jolla Phone 2",
+      "sailfish_version": "5.2",
+      "app_version": "2.0.0",
+      "notes": "Installation via Aurora (Samsung S25)\r\nUsing Lock Patch (https://github.com/jussirantala/appsupport-devicelock)\r\nProblem: Missing NFC support in AppSupport",
+      "user_id": "fa46386a-a0b7-45b4-ae7e-4d4fdb4e141c",
+      "platform": "android",
+      "works": "partial",
+      "dependency": null,
+      "native_app_name": null,
+      "id": "17ef3756-08a4-4e8b-81f0-bcd57689262f",
+      "created_at": "2026-12-17T10:25:48.677988"
+    },
+    {
+      "app_id": "41a7f122-2636-4057-8208-feb4b5294f48",
+      "reporter_name": "Anonymous",
+      "device": "Commodore Callback 8020",
+      "sailfish_version": "5.3.0.27",
+      "app_version": "",
+      "notes": "The App can‘t connect to my Google Account, therefore can‘t restore the purchase which you need to fully use the app",
+      "user_id": null,
+      "platform": "android",
+      "works": "no",
+      "dependency": "microg",
+      "native_app_name": null,
+      "id": "79ba0a54-9176-4035-9b3d-9f2718e11682",
+      "created_at": "2026-12-17T12:44:05.612418"
+    },
+    {
+      "app_id": "025322b1-3823-4b56-af66-7300f01b0885",
+      "reporter_name": "Anonymous",
+      "device": "",
+      "sailfish_version": "",
+      "app_version": "",
+      "notes": "",
+      "user_id": null,
+      "platform": "browser",
+      "works": "yes",
+      "dependency": null,
+      "native_app_name": null,
+      "id": "a2347162-51a0-4f66-8e97-5ca528eef0bf",
+      "created_at": "2026-12-18T01:02:44.545406"
     }
   ]
 }
