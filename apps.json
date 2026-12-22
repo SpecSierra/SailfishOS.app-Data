@@ -3552,10 +3552,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 3,
+      "reports_count": 4,
       "id": "de7a5045-d0dc-49f6-8e70-4d6dc4fc1032",
       "created_at": "2026-01-23T12:42:13.034034",
-      "updated_at": "2026-10-17T13:04:25.436497"
+      "updated_at": "2026-12-21T12:28:05.251929"
     },
     {
       "android_name": "Virta",
@@ -6932,10 +6932,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 0,
+      "reports_count": 1,
       "id": "f1551a44-51c7-4c53-aeb9-c0666fb9ccb5",
       "created_at": "2026-04-10T13:09:35.195855",
-      "updated_at": "2026-04-10T13:09:35.195868"
+      "updated_at": "2026-12-21T06:29:43.140460"
     },
     {
       "android_name": "BBVA Spain | Online Banking",
@@ -15754,6 +15754,57 @@
       "id": "538fc6f4-d532-4940-a0da-a82e908dd6d2",
       "created_at": "2026-12-20T13:42:43.151418",
       "updated_at": "2026-12-20T13:42:43.151440"
+    },
+    {
+      "android_name": "UKG Pro",
+      "android_package": "com.ukg.oneapp",
+      "android_description": "Simple and intuitive by design, the UKG Pro mobile app gives you instant, secure access to relevant employee information, tools, and insights helping you stay productive and engaged on the go. From clocking time and flexing schedules to checking pay and setting aspirational goals, you’ll discover how delightful work can be. As an employee, you’ll be able to: •\tView and update personal HR and pay information •\tView your organization chart •\tCalculate take-home pay based on different “what-if” sce",
+      "android_icon_url": "/icons/com_ukg_oneapp.png",
+      "category": "business",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 1,
+      "id": "83e29e88-ddab-40d8-a2f2-291970faa32e",
+      "created_at": "2026-12-21T06:27:54.951369",
+      "updated_at": "2026-12-21T06:32:31.377462"
+    },
+    {
+      "android_name": "ViCare",
+      "android_package": "com.viessmann.vicare",
+      "android_description": "ViCare - the best way to connect to your Viessmann heating system. New possibilities to control your heating system via the Internet offers the ViCare app. With the simple graphical user interface of ViCare, the operation of the heating system is very intuitive. Feel secure Warmth and reassurance in one ● In one view, get an instant check if everything is in order ● Access to your preferred installer - quickly and easily Save costs Set your preferred room temperature and save money when you’re a",
+      "android_icon_url": "/icons/com_viessmann_vicare.png",
+      "category": "utilities",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 3,
+      "id": "d2a28a79-06d2-4181-8c14-0aad1c80b328",
+      "created_at": "2026-12-21T14:42:44.533102",
+      "updated_at": "2026-12-21T14:43:51.287311"
+    },
+    {
+      "android_name": "Simply Draw: Learn to Draw",
+      "android_package": "com.hellosimply.simplydraw",
+      "android_description": "Learn and practice drawing beautiful pencil drawings on paper. Creator Reviews: * “Simply Draw makes creating art a very calming and fun experience! The app inspires you to draw your own way and gives you a personalized path that teaches you exactly what you’re interested in. It’s truly the best way to learn and develop your skills.” * “Simply Draw made me hang my art on the fridge! Never in my life did I ever think I’d be proud enough of my work to do something like that, it’s really amazing”. ",
+      "android_icon_url": "/icons/com_hellosimply_simplydraw.png",
+      "category": "education",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "73c5c9c5-3791-4741-a77c-36b2ddd28cb6",
+      "created_at": "2026-12-21T17:46:09.354191",
+      "updated_at": "2026-12-21T17:46:09.354207"
     }
   ]
 }
