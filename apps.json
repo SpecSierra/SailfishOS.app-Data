@@ -821,9 +821,9 @@
       "android_support_works": "no",
       "android_support_rating": 1,
       "android_support_notes": "Useless (A4)",
-      "reports_count": 2,
+      "reports_count": 3,
       "created_at": "2026-01-19T22:00:00",
-      "updated_at": "2026-11-06T13:36:24.283421"
+      "updated_at": "2026-12-22T23:34:40.330107"
     },
     {
       "id": "bank-fi-saastopankki-id",
@@ -1101,9 +1101,9 @@
       "android_support_works": "yes",
       "android_support_rating": 5,
       "android_support_notes": "Works (A1)",
-      "reports_count": 5,
+      "reports_count": 6,
       "created_at": "2026-01-19T22:00:00",
-      "updated_at": "2026-09-23T17:50:15.330677"
+      "updated_at": "2026-12-22T08:46:44.253988"
     },
     {
       "id": "bank-de-hanseatic",
@@ -1141,9 +1141,9 @@
       "android_support_works": "yes",
       "android_support_rating": 5,
       "android_support_notes": "Works (A1/G1)",
-      "reports_count": 7,
+      "reports_count": 8,
       "created_at": "2026-01-19T22:00:00",
-      "updated_at": "2026-12-03T11:32:57.729999"
+      "updated_at": "2026-12-22T08:46:09.708437"
     },
     {
       "id": "bank-de-postbank",
@@ -2544,10 +2544,10 @@
       "android_support_works": "yes",
       "android_support_rating": 5,
       "android_support_notes": "",
-      "reports_count": 2,
+      "reports_count": 3,
       "id": "f6f207f9-f318-44b7-bcfa-a7df438b0d2d",
       "created_at": "2026-01-21T08:46:17.072771",
-      "updated_at": "2026-09-02T07:46:46.187455"
+      "updated_at": "2026-12-22T08:48:21.097930"
     },
     {
       "android_name": "DB Navigator",
@@ -2598,10 +2598,10 @@
       "android_support_works": "yes",
       "android_support_rating": 5,
       "android_support_notes": "",
-      "reports_count": 3,
+      "reports_count": 4,
       "id": "59f8c0ca-60a9-4769-9736-f5478200f3a5",
       "created_at": "2026-01-21T08:49:47.869631",
-      "updated_at": "2026-09-19T15:22:05.976955"
+      "updated_at": "2026-12-22T08:48:58.642423"
     },
     {
       "android_name": "Minecraft: Dream it, Build it!",
@@ -2634,10 +2634,10 @@
       "android_support_works": "yes",
       "android_support_rating": 5,
       "android_support_notes": "",
-      "reports_count": 6,
+      "reports_count": 7,
       "id": "58f2c13c-72a0-460b-a6a1-1069d05e8b58",
       "created_at": "2026-01-21T08:57:37.521560",
-      "updated_at": "2026-11-04T14:13:20.313808"
+      "updated_at": "2026-12-22T08:51:13.791973"
     },
     {
       "android_name": "ÖBB Tickets",
@@ -3816,10 +3816,10 @@
       "native_store_url": "https://sailfishos-chum.github.io/apps/harbour-pure-maps/",
       "native_rating": "platinum",
       "additional_native_apps": [],
-      "reports_count": 8,
+      "reports_count": 9,
       "id": "a0e14734-455f-4967-811b-e0c83d3c523c",
       "created_at": "2026-01-23T20:55:44.852982",
-      "updated_at": "2026-09-10T09:15:52.718533"
+      "updated_at": "2026-12-22T08:53:35.014404"
     },
     {
       "android_name": "privacyIDEA Authenticator",
@@ -5231,10 +5231,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 1,
+      "reports_count": 2,
       "id": "a1298a64-28e6-4ba0-92c9-80d237d379d4",
       "created_at": "2026-02-02T00:13:40.543799",
-      "updated_at": "2026-02-02T00:14:03.629796"
+      "updated_at": "2026-12-22T09:24:34.137189"
     },
     {
       "android_name": "Turkish Airlines Flight Ticket",
@@ -5384,10 +5384,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 2,
+      "reports_count": 3,
       "id": "7456007e-8196-405a-b836-228960eec82c",
       "created_at": "2026-02-04T08:23:02.843560",
-      "updated_at": "2026-07-18T09:02:34.946142"
+      "updated_at": "2026-12-22T12:41:06.872219"
     },
     {
       "android_name": "MobilePay",
@@ -6372,7 +6372,7 @@
       "reports_count": 3,
       "id": "2b5b87d0-c4d5-4881-89ad-db76dbf83c9a",
       "created_at": "2026-02-21T10:12:24.879558",
-      "updated_at": "2026-10-28T13:15:25.653083"
+      "updated_at": "2026-12-22T17:24:30.197597"
     },
     {
       "android_name": "Amazon Kindle",
@@ -6779,10 +6779,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 5,
+      "reports_count": 6,
       "id": "4627fbe4-fe01-4cef-9886-aaae9772dd43",
       "created_at": "2026-04-06T17:40:04.058918",
-      "updated_at": "2026-12-03T11:37:28.965888"
+      "updated_at": "2026-12-22T08:50:46.429833"
     },
     {
       "android_name": "ConnectBot",
@@ -6969,7 +6969,7 @@
       "reports_count": 2,
       "id": "f0d4dfed-a3d9-44f8-99f2-dd81932673bc",
       "created_at": "2026-04-11T18:37:01.391408",
-      "updated_at": "2026-04-12T07:12:54.419808"
+      "updated_at": "2026-12-22T17:21:34.215959"
     },
     {
       "android_name": "Seek by iNaturalist",
@@ -12458,10 +12458,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 0,
+      "reports_count": 1,
       "id": "56d5ef05-5375-4ef3-8b46-dcea6fd29c25",
       "created_at": "2026-09-14T08:13:13.575052",
-      "updated_at": "2026-09-14T08:13:13.575067"
+      "updated_at": "2026-12-22T08:52:57.706900"
     },
     {
       "android_name": "NetBird P2P VPN",
@@ -13877,10 +13877,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 2,
+      "reports_count": 3,
       "id": "16e4e3f7-0833-429a-a37e-36b40d329138",
       "created_at": "2026-10-16T12:42:37.312790",
-      "updated_at": "2026-11-04T05:51:29.977084"
+      "updated_at": "2026-12-22T09:46:30.908275"
     },
     {
       "android_name": "FUTO Keyboard",
@@ -15805,6 +15805,74 @@
       "id": "73c5c9c5-3791-4741-a77c-36b2ddd28cb6",
       "created_at": "2026-12-21T17:46:09.354191",
       "updated_at": "2026-12-21T17:46:09.354207"
+    },
+    {
+      "android_name": "Lichess · Online/Offline Chess",
+      "android_package": "org.lichess.mobileV2",
+      "android_description": "Lichess is a free/libre, open-source chess application run by a non-profit charity and supported by volunteers and donations. All features are free for everyone, with no ads, no tracking and no paywalls, forever. Today, Lichess users play more than five million games every day. Lichess is one of the most popular chess websites in the world while remaining 100% free. With the Lichess app, you can: - play real time or correspondence chess - play arena tournaments - play against online & offline bo",
+      "android_icon_url": "/icons/org_lichess_mobileV2.png",
+      "category": "games",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "efeaa0ba-b84e-4c17-86c7-a434323a2204",
+      "created_at": "2026-12-22T07:59:57.668391",
+      "updated_at": "2026-12-22T07:59:57.668409"
+    },
+    {
+      "android_name": "CaixaBankNow・Mobile banking",
+      "android_package": "es.lacaixa.mobile.android.newwapicon",
+      "android_description": "Download the CaixaBank app and manage your money from your phone, without visiting a branch or ATM. A fast, stable and reliable mobile banking app: access what you use most in seconds and enjoy a smooth experience whenever you need it. With CaixaBank, manage your money independently, every day. With a 4.8* rating on Google Play and over 1.1 million reviews, CaixaBank is one of the highest-rated mobile banking apps in the Spanish market, with 90% positive reviews. We listen to our users and build",
+      "android_icon_url": "/icons/es_lacaixa_mobile_android_newwapicon.png",
+      "category": "banking",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "a993d752-55eb-46ba-93e6-d8708b3bf7de",
+      "created_at": "2026-12-22T18:44:07.180863",
+      "updated_at": "2026-12-22T18:44:07.180887"
+    },
+    {
+      "android_name": "Mein Konstanz",
+      "android_package": "de.endios.stappy.konstanz",
+      "android_description": "The free app \"My Constance\" is popular with Constance residents and guests alike. The app from Stadtwerke Konstanz offers you information about Konstanz, waste disposal and all mobility services from a single source. Would you like to rent a Konrad or TINK cargo bike, know when the Rote Arnold leaves your stop or buy a discounted short-haul ticket? You can find these and other mobility services clearly on one screen. In addition, \"Mein Konstanz\" has other services that make life in Konstanz easi",
+      "android_icon_url": "/icons/de_endios_stappy_konstanz.png",
+      "category": "travel",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "47b86ff5-2c58-4615-9642-c4641e4c3112",
+      "created_at": "2026-12-22T22:55:59.085179",
+      "updated_at": "2026-12-22T22:55:59.085203"
+    },
+    {
+      "android_name": "Libby: Read Library Books",
+      "android_package": "com.overdrive.mobile.android.libby",
+      "android_description": "Discover millions of ebooks, audiobooks, and magazines from your local library with Libby, the award-winning reading app. Borrow instantly with your library card and start reading or listening today. From bestsellers and new releases to classics, romance, memoirs, mystery, fantasy, self-help, and kids’ books, Libby gives you access to your library’s full digital collection anytime, anywhere. Borrow and read instantly - Access millions of ebooks and audiobooks from your local library - Browse pop",
+      "android_icon_url": "/icons/com_overdrive_mobile_android_libby.png",
+      "category": "news",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "e1696aa1-6bbe-47b9-aeb5-fa6a445ea159",
+      "created_at": "2026-12-23T01:32:44.264171",
+      "updated_at": "2026-12-23T01:32:44.264195"
     }
   ]
 }
