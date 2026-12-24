@@ -94,10 +94,10 @@
       "android_support_works": "yes",
       "android_support_rating": 5,
       "android_support_notes": "",
-      "reports_count": 9,
+      "reports_count": 10,
       "id": "5",
       "created_at": "2024-01-01T00:00:00",
-      "updated_at": "2026-12-03T11:39:36.398855"
+      "updated_at": "2026-12-23T09:48:22.233605"
     },
     {
       "android_name": "YouTube",
@@ -137,10 +137,10 @@
       "android_support_works": "yes",
       "android_support_rating": 5,
       "android_support_notes": "",
-      "reports_count": 15,
+      "reports_count": 16,
       "id": "7",
       "created_at": "2024-01-01T00:00:00",
-      "updated_at": "2026-10-15T10:39:52.313609"
+      "updated_at": "2026-12-23T09:36:17.592135"
     },
     {
       "android_name": "Google Maps",
@@ -381,9 +381,9 @@
       "android_support_works": "yes",
       "android_support_rating": 5,
       "android_support_notes": "Web access works (W1) with ESR91",
-      "reports_count": 3,
+      "reports_count": 5,
       "created_at": "2026-01-19T22:00:00",
-      "updated_at": "2026-09-25T18:55:29.721063"
+      "updated_at": "2026-12-23T10:26:42.060844"
     },
     {
       "id": "bank-be-triodos",
@@ -6932,10 +6932,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 1,
+      "reports_count": 2,
       "id": "f1551a44-51c7-4c53-aeb9-c0666fb9ccb5",
       "created_at": "2026-04-10T13:09:35.195855",
-      "updated_at": "2026-12-21T06:29:43.140460"
+      "updated_at": "2026-12-23T13:48:21.033542"
     },
     {
       "android_name": "BBVA Spain | Online Banking",
@@ -7374,10 +7374,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 2,
+      "reports_count": 3,
       "id": "15340c26-6457-464f-b5ed-d3607048d81c",
       "created_at": "2026-05-27T09:41:17.991596",
-      "updated_at": "2026-05-28T05:01:36.665957"
+      "updated_at": "2026-12-23T13:29:33.411841"
     },
     {
       "android_name": "Trade Republic: Broker & Bank",
@@ -7391,10 +7391,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 7,
+      "reports_count": 8,
       "id": "d93a0759-5d6a-4775-9cff-ebfb829a382a",
       "created_at": "2026-05-27T20:19:39.911857",
-      "updated_at": "2026-11-04T12:26:27.702419"
+      "updated_at": "2026-12-23T07:30:57.798794"
     },
     {
       "android_name": "Bolt: Request a Ride",
@@ -15873,6 +15873,159 @@
       "id": "e1696aa1-6bbe-47b9-aeb5-fa6a445ea159",
       "created_at": "2026-12-23T01:32:44.264171",
       "updated_at": "2026-12-23T01:32:44.264195"
+    },
+    {
+      "android_name": "USAA Mobile",
+      "android_package": "com.usaa.mobile.android.usaa",
+      "android_description": "USAA is an organization founded by military members for military members. We understand the unique needs of service members, veterans and their families. The USAA Mobile App gives you convenient and secure account access from your mobile device. You can manage your finances, insurance and more. With just a few taps, you can do things like transfer money, pay bills and deposit checks. USAA Mobile App features include: -Banking: Pay bills, send money with Zelle®, deposit checks, transfer funds and",
+      "android_icon_url": "/icons/com_usaa_mobile_android_usaa.png",
+      "category": "banking",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "5458ee00-f03b-4294-94b9-1e9795a1ea7c",
+      "created_at": "2026-12-23T04:59:29.063599",
+      "updated_at": "2026-12-23T04:59:29.063690"
+    },
+    {
+      "android_name": "Gmail",
+      "android_package": "com.google.android.gm",
+      "android_description": "The official Gmail app brings the best of Gmail to your Android phone or tablet with enhanced security protections, multiple account support, and powerful search to find the details you need. Use the power of Google AI to help you write, organize, search, and clear your inbox even faster. Gmail is also available on Wear OS so you can stay productive and manage emails right from your wrist. With the Gmail app you can: • Find the details you need with summary cards at the top of your emails • Unsu",
+      "android_icon_url": "/icons/com_google_android_gm.png",
+      "category": "productivity",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "258e9df8-73e6-4a52-bc85-8f33f7d67aea",
+      "created_at": "2026-12-23T05:01:23.874940",
+      "updated_at": "2026-12-23T05:01:23.874955"
+    },
+    {
+      "android_name": "Intuit Credit Karma",
+      "android_package": "com.creditkarma.mobile",
+      "android_description": "SEE YOUR UP-TO-DATE FINANCIAL SUMMARY -Know exactly where your money is going -Get alerts when your credit scores change EASILY COMPARE YOUR OFFERS -See personalized credit card recommendations and loan offers -Compare real insurance options CONNECT YOUR ACCOUNTS & SAVE MONEY -Track your monthly spending & categorize your transactions -Build credit history with bills you already pay with Credit Spark™ -Get more value out of the cards in your wallet with Cards Optimizer BANK ONLINE -Open Credit K",
+      "android_icon_url": "/icons/com_creditkarma_mobile.png",
+      "category": "banking",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "8b6ea6af-09c1-4ff9-ab7d-b86ea63dbd75",
+      "created_at": "2026-12-23T05:03:19.874286",
+      "updated_at": "2026-12-23T05:03:19.874311"
+    },
+    {
+      "android_name": "Fidelity Investments",
+      "android_package": "com.fidelity.android",
+      "android_description": "Our award-winning app gives you professional insights & powerful tools to help you make smarter money decisions. •\tInvest in stocks, ETFs & mutual funds using industry-leading research & analysis •\tTrade & transfer cryptocurrencies like bitcoin & ethereum with Fidelity Crypto® Cash management •\tTrade, transfer, deposit checks & pay bills •\tSchedule transfers & automate investments Alerts & notifications •\tReceive timely alerts & set price triggers to help manage your stock trading 24/7 support &",
+      "android_icon_url": "/icons/com_fidelity_android.png",
+      "category": "banking",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "4e06af32-431d-474a-a0ca-d7ffe295e944",
+      "created_at": "2026-12-23T05:04:25.696508",
+      "updated_at": "2026-12-23T05:04:25.696534"
+    },
+    {
+      "android_name": "elekeeper",
+      "android_package": "com.saj.home",
+      "android_description": "The smart energy management system(elekeeper、eSAJ Home), an one-stop home and commercial energy management platform for power generation, storage, charging and consumption, monitors power generation data, battery data, and electricity consumption data in real-time. It also provides smart alarms for automatic fault elimination, Bluetooth/Wi-Fi/remote cloud connectivity and data analysis charts, while providing optimal energy usage solutions for residence through big data prediction and analysis.",
+      "android_icon_url": "/icons/com_saj_home.png",
+      "category": "utilities",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 1,
+      "id": "bf9659fd-4d65-4a5d-93bb-217079ceb370",
+      "created_at": "2026-12-23T14:48:24.746901",
+      "updated_at": "2026-12-23T14:49:31.484427"
+    },
+    {
+      "android_name": "Greenchoice",
+      "android_package": "nl.greenchoice.android",
+      "android_description": "With the free Greenchoice app you can arrange many energy matters yourself. Simple, anytime, anywhere. This way you get a grip on your energy bill. - Always insight into your consumption and return - Easily adjust your installment amount - Change your contact and / or payment details - Notify us of a move - View all payments and annual invoices",
+      "android_icon_url": "/icons/nl_greenchoice_android.png",
+      "category": "utilities",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 2,
+      "id": "4a5c32a0-7a37-44dc-b5da-59a79b65d60d",
+      "created_at": "2026-12-23T15:31:52.749674",
+      "updated_at": "2026-12-23T15:35:10.841734"
+    },
+    {
+      "android_name": "UGREEN NAS",
+      "android_package": "com.ugreen.pro",
+      "android_description": "UGREEN NAS - an efficient application designed for UGOS system management. It empowers you to manage your personal data seamlessly across all your devices and thus enjoy a smarter, more personalized experience. 【Control Panel】 • User Management:  Assign access permissions flexibly. • Hardware & Power: Configure buzzer, fan, and hard drive sleep modes, etc. • Network: Set up internal/external network connections and web server configurations. • File Service: Configure file protocols, including SM",
+      "android_icon_url": "/icons/com_ugreen_pro.png",
+      "category": "utilities",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "99119287-db86-415c-937d-9b43efa0a1b4",
+      "created_at": "2026-12-23T17:24:58.197351",
+      "updated_at": "2026-12-23T17:24:58.197375"
+    },
+    {
+      "android_name": "Navy Federal Credit Union",
+      "android_package": "com.navyfederal.android",
+      "android_description": "Bank easy with the Navy Federal mobile app! With a great look and feel, we’ve made the mobile app easier to find information on your accounts and transactions. Breeze through payments, transfers, and check deposits with just a few taps. Quickly sign-in using a 4-digit passcode. Apply for a credit card, a personal loan, or membership, or find your closest ATM or branch. Features: • Safe and Secure. Access your accounts 24 hours a day. • Use your fingerprint or a four digit passcode to see your ba",
+      "android_icon_url": "/icons/com_navyfederal_android.png",
+      "category": "banking",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "0c42260e-0574-4f9f-b4e0-9549f3d764d1",
+      "created_at": "2026-12-23T18:50:05.169173",
+      "updated_at": "2026-12-23T18:50:05.169201"
+    },
+    {
+      "android_name": "Google Messages",
+      "android_package": "com.google.android.apps.messaging",
+      "android_description": "Google Messages is the official Google app for messaging. Google Messages is revolutionizing how a billion users connect and is powered by Rich Communication Services (RCS), the industry standard for texting that replaces SMS and MMS. With RCS, you can share high resolution photos and videos, enjoy dynamic group chats, and seamlessly connect with other RCS users including your iPhone friends. •        Rich Communication: Share high-quality photos and videos, see when friends are typing, and enjo",
+      "android_icon_url": "/icons/com_google_android_apps_messaging.png",
+      "category": "messaging",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "b662688f-3f49-406a-b321-88fe15d0f157",
+      "created_at": "2026-12-24T00:05:15.099995",
+      "updated_at": "2026-12-24T00:05:15.100020"
     }
   ]
 }
