@@ -137,10 +137,10 @@
       "android_support_works": "yes",
       "android_support_rating": 5,
       "android_support_notes": "",
-      "reports_count": 17,
+      "reports_count": 16,
       "id": "7",
       "created_at": "2024-01-01T00:00:00",
-      "updated_at": "2026-12-24T13:50:48.824328"
+      "updated_at": "2026-12-26T15:38:07.926751"
     },
     {
       "android_name": "Google Maps",
@@ -301,9 +301,9 @@
       "android_support_works": "yes",
       "android_support_rating": 5,
       "android_support_notes": "Works (A1)",
-      "reports_count": 2,
+      "reports_count": 3,
       "created_at": "2026-01-19T22:00:00",
-      "updated_at": "2026-01-22T10:55:10.674011"
+      "updated_at": "2026-12-26T20:54:02.751127"
     },
     {
       "id": "bank-at-volksbank-quick",
@@ -321,9 +321,9 @@
       "android_support_works": "yes",
       "android_support_rating": 5,
       "android_support_notes": "Works (A1)",
-      "reports_count": 2,
+      "reports_count": 3,
       "created_at": "2026-01-19T22:00:00",
-      "updated_at": "2026-01-23T20:58:21.283311"
+      "updated_at": "2026-12-26T20:53:05.915108"
     },
     {
       "id": "bank-au-westpac",
@@ -801,9 +801,9 @@
       "android_support_works": "yes",
       "android_support_rating": 5,
       "android_support_notes": "Works (A1/G1), location dependent features may not work",
-      "reports_count": 11,
+      "reports_count": 12,
       "created_at": "2026-01-19T22:00:00",
-      "updated_at": "2026-11-19T21:19:33.238491"
+      "updated_at": "2026-12-27T01:11:41.181516"
     },
     {
       "id": "bank-fi-saastopankki",
@@ -3286,10 +3286,10 @@
       "dependency": "none",
       "browser_works": "unknown",
       "browser_notes": "",
-      "reports_count": 10,
+      "reports_count": 11,
       "id": "57ff5279-ccec-47c4-9dd1-0825720a464f",
       "created_at": "2026-01-23T08:40:06.917941",
-      "updated_at": "2026-12-20T19:17:08.220386"
+      "updated_at": "2026-12-26T11:08:01.551348"
     },
     {
       "android_name": "EVENTIM DE: Tickets for Events",
@@ -3799,10 +3799,10 @@
       "dependency": "none",
       "browser_works": "unknown",
       "browser_notes": "",
-      "reports_count": 1,
+      "reports_count": 2,
       "id": "9c81f9d0-b08d-47db-86b3-7733250c4ba2",
       "created_at": "2026-01-23T20:53:39.342444",
-      "updated_at": "2026-01-23T20:54:22.809326"
+      "updated_at": "2026-12-26T20:51:48.769467"
     },
     {
       "android_name": "HERE WeGo: Maps & Navigation",
@@ -3862,10 +3862,10 @@
       "dependency": "none",
       "browser_works": "unknown",
       "browser_notes": "",
-      "reports_count": 1,
+      "reports_count": 2,
       "id": "fcb52520-1a36-4c74-9125-1b849aec4bd1",
       "created_at": "2026-01-23T21:00:27.232482",
-      "updated_at": "2026-05-22T16:35:26.374248"
+      "updated_at": "2026-12-27T01:12:39.480554"
     },
     {
       "android_name": "Pleco Chinese Dictionary",
@@ -7629,10 +7629,10 @@
       "native_store_url": "https://openrepos.net/content/roundedrectangle/volcanic-glass-2",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 2,
+      "reports_count": 3,
       "id": "abf4fb49-a7ec-40bc-b8cc-4c0a6731fa23",
       "created_at": "2026-06-21T11:40:43.356824",
-      "updated_at": "2026-08-13T12:56:21.798267"
+      "updated_at": "2026-12-26T21:05:19.110077"
     },
     {
       "android_name": "eBird by Cornell Lab",
@@ -16056,10 +16056,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 2,
+      "reports_count": 1,
       "id": "e35631e3-3164-4117-9255-3f0267116416",
       "created_at": "2026-12-24T22:40:09.809138",
-      "updated_at": "2026-12-24T22:41:36.060509"
+      "updated_at": "2026-12-26T15:29:13.059614"
     },
     {
       "android_name": "MyKobold",
@@ -16073,10 +16073,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 2,
+      "reports_count": 1,
       "id": "1bb27a5c-6052-4c74-ba39-ff9583ed5859",
       "created_at": "2026-12-24T22:42:13.254249",
-      "updated_at": "2026-12-24T22:43:26.624781"
+      "updated_at": "2026-12-26T15:29:19.214106"
     },
     {
       "android_name": "SensoWash®",
@@ -16349,6 +16349,159 @@
       "id": "a90796e5-cdb6-41bc-8d02-205ae9c80125",
       "created_at": "2026-12-25T21:25:09.574422",
       "updated_at": "2026-12-25T21:25:09.574447"
+    },
+    {
+      "android_name": "Neue Szene",
+      "android_package": "de.neue_szene.app",
+      "android_description": "The city magazine for Augsburg, Swabia and the surrounding area. All dates, events, news, concerts, cultural news and raffles for your city.",
+      "android_icon_url": "/icons/de_neue_szene_app.png",
+      "category": "news",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 1,
+      "id": "15d993e0-867a-42e2-947d-a729d7040469",
+      "created_at": "2026-12-26T15:49:29.328416",
+      "updated_at": "2026-12-26T15:50:01.685310"
+    },
+    {
+      "android_name": "Starbucks",
+      "android_package": "com.starbucks.mobilecard",
+      "android_description": "More of what you love—all in one place. The Starbucks® app is the easiest way to order ahead, earn Rewards, send eGifts and enjoy the best of Starbucks. Save time by ordering and paying ahead. Get exactly what you want with straightforward customization. Make pickup even easier by saving your go-to cafés. And reorder your favorites with a few taps. For our Starbucks Rewards members: you’ll be able to earn Stars toward free food and drinks, unlock exclusive perks, receive personalized offers and ",
+      "android_icon_url": "/icons/com_starbucks_mobilecard.png",
+      "category": "shopping",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "d156eb20-ecea-415f-81ab-1897952717e3",
+      "created_at": "2026-12-26T16:09:02.414303",
+      "updated_at": "2026-12-26T16:09:02.414348"
+    },
+    {
+      "android_name": "Banque Populaire",
+      "android_package": "fr.banquepopulaire.cyberplus",
+      "android_description": "The Banque Populaire app, online and tailored to your needs. Access your bank's essential everyday services* right on your phone. Managing your budget is easy with the Banque Populaire app: - Easily track your spending with geolocation and simplified transaction descriptions. - Find your transactions from up to 26 months ago with our powerful search engine. - View all your accounts, even those from other banks, on a single screen for a comprehensive overview of your finances with the new account",
+      "android_icon_url": "/icons/fr_banquepopulaire_cyberplus.png",
+      "category": "banking",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "cdb22178-bb13-42ed-b517-3b0fb90cdb3b",
+      "created_at": "2026-12-26T17:16:24.813515",
+      "updated_at": "2026-12-26T17:16:24.813598"
+    },
+    {
+      "android_name": "Zeichen der Sicherheit",
+      "android_package": "at.auva.android.zeichensicher",
+      "android_description": "This app provides information on safety and health related characters such danger, mandatory, prohibition and information signs at work and on the road. If you know the name of each character, you can select the character from a list. If not, specify certain criteria, and you get both the character you sought, as well as the description serve. Alternatively, you can \"scan\" the characters you not familiar with the camera of your smartphone. The character is automatically detected and you get the ",
+      "android_icon_url": "/icons/at_auva_android_zeichensicher.png",
+      "category": "business",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "be7052cc-f6a9-47b6-aff1-bace2899e915",
+      "created_at": "2026-12-26T22:28:36.283627",
+      "updated_at": "2026-12-26T22:28:36.283701"
+    },
+    {
+      "android_name": "Zeichenjäger",
+      "android_package": "de.amsgo.iso7010sammler",
+      "android_description": "Collect real ISO 7010 safety signs – photograph them on-site and check them off in your collection. Whether it's safety signs, prohibition signs, mandatory signs, or warning signs: this app helps you keep track of which signs you've already found and which ones are still missing. FEATURES • Complete overview of ISO 7010 pictograms • Take a photo and assign signs to your collection • At a glance, view your collection progress • Search and filter by number or description • Account with synchroniza",
+      "android_icon_url": "/icons/de_amsgo_iso7010sammler.png",
+      "category": "business",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "0f0df64b-65b2-4c76-9bf9-3cec5f7947e9",
+      "created_at": "2026-12-26T22:29:31.589337",
+      "updated_at": "2026-12-26T22:29:31.589360"
+    },
+    {
+      "android_name": "ZIVA - Zivilschutz Österreich",
+      "android_package": "at.zivilschutz.digivorsorge",
+      "android_description": "Crises and disasters can affect us all: severe weather, power outages, earthquakes, floods, or other events. With ZIVA, your civil protection app, you're prepared – for everyday life and emergencies. ZIVA combines information, preparedness, and alerts on a single platform.",
+      "android_icon_url": "/icons/at_zivilschutz_digivorsorge.png",
+      "category": "utilities",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "583156f5-1fd5-4a58-b386-32a8eb9e532b",
+      "created_at": "2026-12-26T22:31:10.969588",
+      "updated_at": "2026-12-26T22:31:10.969611"
+    },
+    {
+      "android_name": "Galaxus – your online shop",
+      "android_package": "com.galaxusapp",
+      "android_description": "Whether you’re on the lookout for toys, a new sofa, a little something for your garden or a laptop, you’ll find pretty much everything on Galaxus. Always at fair prices, delivered quickly, reliably and free of charge to your home. With this app, it’s easy to have a virtual rummage through our online shop. Get the lowdown on individual products with the help of our independent editorial team. Be inspired by new trends. And get involved in our Community. FIND THE RIGHT PRODUCT • Discover our range",
+      "android_icon_url": "/icons/com_galaxusapp.png",
+      "category": "shopping",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "d415a99c-15f4-4ff9-995b-4c8a38509e5f",
+      "created_at": "2026-12-26T22:41:11.474401",
+      "updated_at": "2026-12-26T22:41:11.474432"
+    },
+    {
+      "android_name": "ByCS-Drive",
+      "android_package": "com.bycsdrive.android",
+      "android_description": "ByCS-Drive provides powerful cloud storage that enables secure and synchronous file storage on various devices. ByCS-Drive is specifically designed for use in Bavarian schools and allows for easy file sharing in everyday school life. With the integrated ByCS-Office, text, spreadsheet, and presentation documents can be created and edited simultaneously with multiple people, e.g., the entire class or a student council. Features: The features of ByCS-Drive include: · Permissions for sharing your ow",
+      "android_icon_url": "/icons/com_bycsdrive_android.png",
+      "category": "education",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "fa2b2003-eb60-41a2-af1c-c595f2a08b2f",
+      "created_at": "2026-12-26T22:42:16.128551",
+      "updated_at": "2026-12-26T22:42:16.128585"
+    },
+    {
+      "android_name": "Autobahn App",
+      "android_package": "berlin.prototype.autobahn",
+      "android_description": "Via the Autobahn app: Traffic information and much more about German motorways directly from the federal Autobahn GmbH. what we offer The Autobahn app is aimed at users of German highways who are looking for additional reliable information about federal highways in addition to the options available in the navigation app they use. Frequent users in particular, such as commuters or professional drivers, receive valuable additional information about the current traffic situation and planned and cur",
+      "android_icon_url": "/icons/berlin_prototype_autobahn.png",
+      "category": "travel",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "131577bf-122d-45e3-b0a1-0ad26f687260",
+      "created_at": "2026-12-26T22:43:47.142989",
+      "updated_at": "2026-12-26T22:43:47.143023"
     }
   ]
 }
