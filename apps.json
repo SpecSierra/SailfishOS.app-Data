@@ -801,9 +801,9 @@
       "android_support_works": "yes",
       "android_support_rating": 5,
       "android_support_notes": "Works (A1/G1), location dependent features may not work",
-      "reports_count": 12,
+      "reports_count": 13,
       "created_at": "2026-01-19T22:00:00",
-      "updated_at": "2026-12-27T01:11:41.181516"
+      "updated_at": "2026-12-28T09:07:49.112578"
     },
     {
       "id": "bank-fi-saastopankki",
@@ -5800,10 +5800,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 2,
+      "reports_count": 3,
       "id": "71dc5f6b-a44b-41be-97af-fc099e133d44",
       "created_at": "2026-02-07T19:44:02.766875",
-      "updated_at": "2026-07-09T14:06:27.920764"
+      "updated_at": "2026-12-28T13:19:06.914221"
     },
     {
       "android_name": "Element Classic",
@@ -10587,10 +10587,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 4,
+      "reports_count": 5,
       "id": "397f9582-b1c2-455b-9388-2cb45cb508c4",
       "created_at": "2026-07-29T12:28:40.393438",
-      "updated_at": "2026-11-25T16:59:26.571043"
+      "updated_at": "2026-12-28T15:39:52.792947"
     },
     {
       "android_name": "easybank Deutschland",
@@ -13305,10 +13305,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 0,
+      "reports_count": 1,
       "id": "0d708ff5-9920-475a-96c9-8c4f6ca11db7",
       "created_at": "2026-10-02T08:38:13.352020",
-      "updated_at": "2026-10-02T08:38:13.352038"
+      "updated_at": "2026-12-28T15:09:11.907332"
     },
     {
       "android_name": "I LOCK IT - Smart bike lock",
@@ -16712,6 +16712,40 @@
       "id": "8de6ef2b-47e8-4ad8-8e98-0b0afdf734c5",
       "created_at": "2026-12-28T02:57:15.310853",
       "updated_at": "2026-12-28T02:57:15.310871"
+    },
+    {
+      "android_name": "Home Network",
+      "android_package": "com.devolo.dlan2",
+      "android_description": "The devolo Home Network app for controlling your devolo adaptors the easy way. Keep an eye on all your devolo devices at once - no matter how many you have. Check the connection status in the house or adjust the configuration - it's so easy. Perform setup in the blink of an eye with the app: an intuitive assistant guides you through the whole installation process step by step, offering immediate solutions for even small issues. You are ready for the perfect home network. The following dLAN devic",
+      "android_icon_url": "/icons/com_devolo_dlan2.png",
+      "category": "social_media",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 1,
+      "id": "b025b509-1436-43ef-9155-e84c6fd43683",
+      "created_at": "2026-12-28T15:20:49.852982",
+      "updated_at": "2026-12-28T15:21:09.427115"
+    },
+    {
+      "android_name": "brightwheel: Childcare App",
+      "android_package": "co.kidcasa.app",
+      "android_description": "Brightwheel is an all-in-one childcare management software that saves time and simplifies operations for early education providers. From billing and parent communication to curriculum and admissions, it combines everything you need in one easy-to-use platform. Trusted by millions of educators and families and backed by a dedicated support team, brightwheel strengthens family connections and ensures seamless operations with reliable performance and robust security. With brightwheel, you’ll spend ",
+      "android_icon_url": "/icons/co_kidcasa_app.png",
+      "category": "education",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "6f6ca401-6961-4c1f-9e99-f7f061eb8a85",
+      "created_at": "2026-12-28T15:49:31.194092",
+      "updated_at": "2026-12-28T15:49:31.194115"
     }
   ]
 }
