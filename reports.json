@@ -20739,7 +20739,7 @@
       "device": "Jolla Phone 2",
       "sailfish_version": "5.2",
       "app_version": "22.26.51-row+200612",
-      "notes": "Requires Firefox as default browser, otherwise login does not work (hopefully to be fixed with SFOS 5.3/ESR153). Tested successfully: Getting car statusupdates, setting charging timers and profiles, navigation (map uses \"MapLibre SDK for Android\", search seems to be done via Google) including send route to car, car location on map.\r\nThe only thing not working is the \"Navigate to car\" button in map-view. This seems to require google maps (\"com.google.android.apps.maps\" requested) - but remind: In the apps main view, it's shown on the correctly positioned map.",
+      "notes": "Requires Firefox as default browser, otherwise login does not work (hopefully to be fixed with SFOS 5.3/ESR153). Tested successfully: Getting car status updates, setting charging timers and profiles, navigation (map uses \"MapLibre SDK for Android\", search seems to be done via Google) including send route to car, car location on map (Main view).\r\nThe only thing not working is the \"Navigate to car\" button in *map*-view. This seems to require google maps (\"com.google.android.apps.maps\" requested) - but as it's shown in the apps main view on the correctly positioned map, I don't consider this to be an issue...",
       "user_id": "4d7fe6a2-8a77-4fc1-968a-5b53cc35caf0",
       "platform": "android",
       "works": "yes",
@@ -20777,6 +20777,21 @@
       "native_app_name": null,
       "id": "862d56f6-4073-478c-b6fa-e3c8c126fd04",
       "created_at": "2026-12-28T15:39:52.740899"
+    },
+    {
+      "app_id": "a97cd57b-5376-4275-a745-a0a12eecfb50",
+      "reporter_name": "Yuki",
+      "device": "Jolla Phone 2",
+      "sailfish_version": "5.2",
+      "app_version": "v373.261126.0",
+      "notes": "The app starts and allows to login, but crashes when the app is connected to the network after a short duration (less than a minute) and does 'something'.",
+      "user_id": null,
+      "platform": "android",
+      "works": "no",
+      "dependency": "none",
+      "native_app_name": null,
+      "id": "fb8039c4-6776-416c-ba66-ea96644dedd8",
+      "created_at": "2026-12-29T22:09:01.688485"
     }
   ]
 }
