@@ -20792,6 +20792,51 @@
       "native_app_name": null,
       "id": "fb8039c4-6776-416c-ba66-ea96644dedd8",
       "created_at": "2026-12-29T22:09:01.688485"
+    },
+    {
+      "app_id": "430c09b9-24c7-4535-93a1-1da796058dd8",
+      "reporter_name": "Anonymous",
+      "device": "Jolla Phone 2",
+      "sailfish_version": "5.2",
+      "app_version": "8.19.0",
+      "notes": "App starts but login doesn't. Probably because Skoda requires Google Play Integrity  ",
+      "user_id": null,
+      "platform": "android",
+      "works": "no",
+      "dependency": null,
+      "native_app_name": null,
+      "id": "161a972d-5ec6-44c2-ad6a-c146f4e5916c",
+      "created_at": "2026-12-30T15:58:09.595339"
+    },
+    {
+      "app_id": "80dc2f85-e59e-4630-905e-27da8b18c46f",
+      "reporter_name": "pietz",
+      "device": "Jolla Phone 2",
+      "sailfish_version": "5.2",
+      "app_version": "",
+      "notes": "It needs microG for current location service.",
+      "user_id": "3e5fcccc-9b4c-49d5-bc24-afa9319fe827",
+      "platform": "android",
+      "works": "yes",
+      "dependency": "microg",
+      "native_app_name": null,
+      "id": "32d29f04-39ec-45a6-839c-b86f65b81c65",
+      "created_at": "2026-12-30T15:58:35.349186"
+    },
+    {
+      "app_id": "448aca2e-6516-4889-b305-63aa980dbabd",
+      "reporter_name": "Anonymous",
+      "device": "Jolla Phone 2",
+      "sailfish_version": "5.2",
+      "app_version": "2026.50.0",
+      "notes": "login works but afterwards the app can't establish a connection to reddit. Regardless of connecting the reddit account with google or not. Even if microG is installed.",
+      "user_id": null,
+      "platform": "android",
+      "works": "no",
+      "dependency": null,
+      "native_app_name": null,
+      "id": "b1c85b4b-4a96-4892-8356-5ad67879fc42",
+      "created_at": "2026-12-30T18:57:04.911396"
     }
   ]
 }

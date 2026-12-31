@@ -4086,10 +4086,10 @@
       "native_store_url": "https://sailfishos-chum.github.io/apps/harbour-meecast/",
       "native_rating": "platinum",
       "additional_native_apps": [],
-      "reports_count": 2,
+      "reports_count": 3,
       "id": "80dc2f85-e59e-4630-905e-27da8b18c46f",
       "created_at": "2026-01-26T09:15:21.062966",
-      "updated_at": "2026-05-29T08:34:24.122132"
+      "updated_at": "2026-12-30T15:58:35.409526"
     },
     {
       "android_name": "My Air",
@@ -8734,10 +8734,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 1,
+      "reports_count": 2,
       "id": "448aca2e-6516-4889-b305-63aa980dbabd",
       "created_at": "2026-07-16T00:31:00.950968",
-      "updated_at": "2026-07-16T00:34:27.854995"
+      "updated_at": "2026-12-30T18:57:04.951512"
     },
     {
       "android_name": "TikTok: Videos, Shop und LIVE",
@@ -16950,6 +16950,23 @@
       "id": "121d108e-a55c-4ed5-ae2b-b1895371d879",
       "created_at": "2026-12-29T14:53:27.443003",
       "updated_at": "2026-12-29T14:53:27.443020"
+    },
+    {
+      "android_name": "MyŠkoda",
+      "android_package": "cz.skodaauto.myskoda",
+      "android_description": "What’s new at MyŠkoda? Calling all connected Škoda drivers! Great news — we have just released the latest version of the MyŠkoda app. So what can you expect to find after updating? Read on to discover the latest features. New homepage — key info at a glance! • Find the most important info on the homepage. • See your vehicle lock status, battery charging status and more with the widget feature. Timestamps show when such information was updated. Remote functions updates • Manage climate control, u",
+      "android_icon_url": "/icons/cz_skodaauto_myskoda.png",
+      "category": "travel",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 1,
+      "id": "430c09b9-24c7-4535-93a1-1da796058dd8",
+      "created_at": "2026-12-30T15:34:32.328373",
+      "updated_at": "2026-12-30T15:58:09.634883"
     }
   ]
 }
