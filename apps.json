@@ -1321,9 +1321,9 @@
       "android_support_works": "yes",
       "android_support_rating": 5,
       "android_support_notes": "Works (A1)",
-      "reports_count": 3,
+      "reports_count": 4,
       "created_at": "2026-01-19T22:00:00",
-      "updated_at": "2026-10-12T09:27:48.933085"
+      "updated_at": "2026-12-31T13:25:11.670660"
     },
     {
       "id": "bank-de-vw-phototan",
@@ -16967,6 +16967,74 @@
       "id": "430c09b9-24c7-4535-93a1-1da796058dd8",
       "created_at": "2026-12-30T15:34:32.328373",
       "updated_at": "2026-12-30T15:58:09.634883"
+    },
+    {
+      "android_name": "VR SecureGo plus",
+      "android_package": "de.fiduciagad.securego.vr",
+      "android_description": "Fast, easy, and secure: With VR SecureGo plus, you can conveniently authorize all your banking and credit card transactions within a single app. APP OVERVIEW * Simply flexible: App for authorizing all banking transactions and online credit card payments * Simply convenient: Direct authorization for the new online banking and your credit card * Simply secure: Highest security standards for your data and transactions * Simply more: Use up to three devices simultaneously for online banking * Easily",
+      "android_icon_url": "/icons/de_fiduciagad_securego_vr.png",
+      "category": "social_media",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 1,
+      "id": "7b59c858-93df-460b-8cfc-978ddbbb6c3a",
+      "created_at": "2026-12-31T13:48:36.050351",
+      "updated_at": "2026-12-31T13:49:17.397059"
+    },
+    {
+      "android_name": "norisbank",
+      "android_package": "com.db.mm.norisbank",
+      "android_description": "ACCOUNT BALANCE AND TRANSACTIONS Keep track of your current account balance and all account movements at any time. TRANSFERS Transfer money (in real time) – including via QR code or photo transfer. Manage your standing orders and schedule future transfers. Authorize your transactions directly in the app with BestSign. SECURITY Set up your BestSign security procedure directly in the app. MANAGE CREDIT CARDS Always keep track of your transactions, receive push notifications, view card details, per",
+      "android_icon_url": "/icons/com_db_mm_norisbank.png",
+      "category": "banking",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 1,
+      "id": "2cbca7f0-b3cf-44bb-afcf-4db6488a138d",
+      "created_at": "2026-12-31T21:15:27.015760",
+      "updated_at": "2026-12-31T21:16:33.796599"
+    },
+    {
+      "android_name": "Ajax Security System",
+      "android_package": "com.ajaxsystems",
+      "android_description": "Ajax Security System keeps you informed about what's happening at your space. Monitor Ajax system status, receive instant alerts, and manage security, video surveillance, and automation through a single intuitive interface. The app is available for Android OS smartphones, Wear OS smartwatches, and Android TV devices. IN THE APP: - Arm and disarm your system with one tap - Monitor events and system status in real time - Receive critical alerts — even when your phone is in silent mode - View visua",
+      "android_icon_url": "/icons/com_ajaxsystems.png",
+      "category": "utilities",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 1,
+      "id": "b62d6b75-b372-46d5-9172-be4763453bdd",
+      "created_at": "2026-12-31T23:29:06.872868",
+      "updated_at": "2026-12-31T23:30:28.742072"
+    },
+    {
+      "android_name": "UniFi Protect",
+      "android_package": "com.ubnt.unifi.protect",
+      "android_description": "UniFi Protect brings the full functionality of our web-based  camera security application to your mobile device. Adopt and manage your Protect devices, stream low-latency livestreams, and download localized recordings directly to your phone. Designed for residential and commercial use, UniFi Protect also allows you to: • Maintain complete data privacy with Cloudless recording storage. • Quickly scrub through hours of Timelapse footage to pinpoint the exact moments you're looking for. • Personali",
+      "android_icon_url": "/icons/com_ubnt_unifi_protect.png",
+      "category": "utilities",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 1,
+      "id": "32055cfa-dd5c-40a9-bfe0-48642b57a5e2",
+      "created_at": "2026-12-31T23:59:41.329887",
+      "updated_at": "2027-01-01T00:00:29.985625"
     }
   ]
 }
