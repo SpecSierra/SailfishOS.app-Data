@@ -137,10 +137,10 @@
       "android_support_works": "yes",
       "android_support_rating": 5,
       "android_support_notes": "",
-      "reports_count": 17,
+      "reports_count": 18,
       "id": "7",
       "created_at": "2024-01-01T00:00:00",
-      "updated_at": "2026-12-28T00:09:48.866878"
+      "updated_at": "2027-01-01T16:59:27.433345"
     },
     {
       "android_name": "Google Maps",
@@ -14464,10 +14464,10 @@
       "native_store_url": "",
       "native_rating": "none",
       "additional_native_apps": [],
-      "reports_count": 1,
+      "reports_count": 2,
       "id": "cee2a091-5330-442a-9a46-c7ee09f369f3",
       "created_at": "2026-11-11T21:35:04.088045",
-      "updated_at": "2026-11-11T21:36:37.312236"
+      "updated_at": "2027-01-01T10:38:28.558067"
     },
     {
       "android_name": "MEGA",
@@ -17035,6 +17035,57 @@
       "id": "32055cfa-dd5c-40a9-bfe0-48642b57a5e2",
       "created_at": "2026-12-31T23:59:41.329887",
       "updated_at": "2027-01-01T00:00:29.985625"
+    },
+    {
+      "android_name": "SimpliSafe Home Security App",
+      "android_package": "com.simplisafe.mobile",
+      "android_description": "The SimpliSafe Home Security app lets you control your SimpliSafe security system from anywhere in the world. Arm and disarm the system, set instant notifications and keep track of everything in an up to the minute timeline. You can even watch and capture live video if you have a SimpliSafe camera.",
+      "android_icon_url": "/icons/com_simplisafe_mobile.png",
+      "category": "utilities",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 0,
+      "id": "2899d184-65fe-42d9-947a-bb8d28ad791a",
+      "created_at": "2027-01-01T04:15:43.974604",
+      "updated_at": "2027-01-01T04:15:43.974629"
+    },
+    {
+      "android_name": "Mintos",
+      "android_package": "com.finance.investing.mintos",
+      "android_description": "Create your wealth with Mintos, one of Europe’s leading investment platforms trusted by 600,000+ investors. With Mintos, you can build and diversify your portfolio across loans, bonds, real estate, ETFs, and money market funds - all assets in one place. Whether you’re starting out or growing a larger portfolio, Mintos gives you the opportunity to earn regular returns, manage risk, and build long-term wealth. Invest like nowhere else Mintos offers a unique mix of asset classes from loans, bonds, ",
+      "android_icon_url": "/icons/com_finance_investing_mintos.png",
+      "category": "banking",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 1,
+      "id": "46b42d17-b8ba-4e97-8fe1-dad8489f7761",
+      "created_at": "2027-01-01T19:54:30.183456",
+      "updated_at": "2027-01-01T19:55:15.338964"
+    },
+    {
+      "android_name": "Tatra banka",
+      "android_package": "sk.tb.ib.tatraandroid",
+      "android_description": "With Tatra banka app you are the first in Slovakia to: •\topen a current account, student, self employed or business account completely online, •\ttake a digital loan online within a few minutes even if you are not yet our client, •\tmanage your finances anywhere, anytime. The bank app is for mobile devices with Android 9.0 or above. Top functionalities of Tatra banka application: 1.\tOnline current, self employed and business account opening and digital lending* with secure Face biometrics technolo",
+      "android_icon_url": "/icons/sk_tb_ib_tatraandroid.png",
+      "category": "banking",
+      "countries": [],
+      "native_exists": false,
+      "native_name": "",
+      "native_store_url": "",
+      "native_rating": "none",
+      "additional_native_apps": [],
+      "reports_count": 1,
+      "id": "b4ffd065-e65d-4a5b-8d26-63ef1fd24fba",
+      "created_at": "2027-01-01T23:18:56.252840",
+      "updated_at": "2027-01-01T23:20:42.509754"
     }
   ]
 }

@@ -20912,6 +20912,66 @@
       "native_app_name": null,
       "id": "f2c100b0-d591-4024-8d8f-f38365672baa",
       "created_at": "2027-01-01T00:00:29.930696"
+    },
+    {
+      "app_id": "cee2a091-5330-442a-9a46-c7ee09f369f3",
+      "reporter_name": "Ellemmennoppi",
+      "device": "",
+      "sailfish_version": "",
+      "app_version": "",
+      "notes": "",
+      "user_id": null,
+      "platform": "android",
+      "works": "no",
+      "dependency": null,
+      "native_app_name": null,
+      "id": "217f0554-f014-4789-a813-880820734dc7",
+      "created_at": "2027-01-01T10:38:28.492805"
+    },
+    {
+      "app_id": "7",
+      "reporter_name": "jaakkomokko",
+      "device": "Jolla Phone 2",
+      "sailfish_version": "5.2",
+      "app_version": "8.39.5",
+      "notes": "When installed from Aurora Store the audio does not work. Instead audio works when installing directly the apk from Signal web site.",
+      "user_id": "86cc0100-dfc5-40f3-a9da-368b09560a0a",
+      "platform": "android",
+      "works": "partial",
+      "dependency": "microg",
+      "native_app_name": null,
+      "id": "db2db3f2-0574-4992-97c6-1057babdedb9",
+      "created_at": "2027-01-01T16:59:27.373286"
+    },
+    {
+      "app_id": "46b42d17-b8ba-4e97-8fe1-dad8489f7761",
+      "reporter_name": "anarion321",
+      "device": "Jolla Phone 2",
+      "sailfish_version": "5.2",
+      "app_version": "",
+      "notes": "Works fine, PIN access",
+      "user_id": "ff148660-86ee-4d0b-b8bf-503ee3d8dbf9",
+      "platform": "android",
+      "works": "yes",
+      "dependency": "none",
+      "native_app_name": null,
+      "id": "6657ec32-427b-44ee-b775-42955066fd72",
+      "created_at": "2027-01-01T19:55:15.279922"
+    },
+    {
+      "app_id": "b4ffd065-e65d-4a5b-8d26-63ef1fd24fba",
+      "reporter_name": "Anonymous",
+      "device": "Jolla Phone 2",
+      "sailfish_version": "5.2",
+      "app_version": "",
+      "notes": "Needs following fix to work https://forum.sailfishos.org/t/5-2-0-22-appsupport-host-name-systemd-cgroup-leaks-into-proc-pid-cgroup-of-android-apps-banking-apps-detect-an-emulator/37722",
+      "user_id": null,
+      "platform": "android",
+      "works": "yes",
+      "dependency": "microg",
+      "native_app_name": null,
+      "id": "1a194435-30e6-4f6e-9f73-602a9650393f",
+      "created_at": "2027-01-01T23:20:42.454731"
     }
   ]
 }
